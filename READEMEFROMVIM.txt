@@ -1,0 +1,9 @@
+### about me
+## name
+Shawn Landrum Jr
+## what i hope to learn
+to use more of the tools in any codespace i use
+learn a new programming language
+get better understanding of what OOP is
+# something interesting about me
+I play chess a lot
